@@ -94,7 +94,7 @@
       "zoom"
       "libreoffice"
       "google-chrome"
-      "cursor"
+      "grok-build-app"
       "cursor-cli"
       "pgadmin4"
       "vlc"
