@@ -24,6 +24,7 @@
     meson
     ninja
     cmake
+    uv
   ];
 
   # Use a custom configuration.nix location.
