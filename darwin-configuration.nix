@@ -102,6 +102,7 @@
       "nordvpn"
       "utm"
       "transmission"
+      "deepseek-harness"
     ];
     taps = [
       # "homebrew/cask"
