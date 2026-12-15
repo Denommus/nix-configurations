@@ -103,6 +103,7 @@
       "utm"
       "transmission"
       "deepseek-harness"
+      "visual-studio-code"
     ];
     taps = [
       # "homebrew/cask"
