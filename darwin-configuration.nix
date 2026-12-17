@@ -26,6 +26,7 @@
     cmake
     uv
     ollama
+    python314Packages.mlx-bin
   ];
 
   # Use a custom configuration.nix location.
