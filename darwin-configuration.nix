@@ -25,6 +25,7 @@
     ninja
     cmake
     uv
+    ollama
   ];
 
   # Use a custom configuration.nix location.
