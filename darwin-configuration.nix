@@ -25,8 +25,6 @@
     ninja
     cmake
     uv
-    ollama
-    python314Packages.mlx-bin
   ];
 
   # Use a custom configuration.nix location.
@@ -62,6 +60,8 @@
   homebrew = {
     enable = true;
     brews = [
+      "ollama"
+      "mlx"
       "webp"
       "freetype"
       "argp-standalone"
