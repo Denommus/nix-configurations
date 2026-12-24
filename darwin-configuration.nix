@@ -25,6 +25,8 @@
     ninja
     cmake
     uv
+    cabal-install
+    ghc
   ];
 
   # Use a custom configuration.nix location.
