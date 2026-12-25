@@ -246,7 +246,7 @@ in
     };
 
     cmake-mode = {
-      enable = true;
+      #enable = true;
       defer = true;
     };
 

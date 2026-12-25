@@ -16,9 +16,9 @@
     nodejs_latest
     yarn
     nixfmt
-    lldb
+    #lldb
     exercism
-    nixd
+    #nixd
     pinentry_mac
     wasm-pack
     meson
@@ -45,8 +45,8 @@
   # $ darwin-rebuild changelog
   system.stateVersion = 5;
   nix = {
-    enable = true;
-    optimise.automatic = true;
+    enable = false;
+    optimise.automatic = false;
     extraOptions = ''
       experimental-features = nix-command flakes
     '';
